@@ -5,15 +5,15 @@ export const site = {
   url: "https://sipup.co.in",
   tagline: "India's #1 Drinking Water Delivery Platform",
   description:
-    "Order drinking water bottles and 20 litre cans from shops near you. SipUp is starting in Raipur, Bhilai, Bilaspur and Pendra.",
+    "Order drinking water bottles and 20 litre cans from shops near you. SipUp is starting in Raipur, Bhilai, Bilaspur, Korba and Pendra.",
   phone: "+919770818292",
   phoneText: "+91 97708 18292",
   email: "sipupp005@gmail.com",
   address: "Korba, Chhattisgarh 495684, India",
 };
 
-export const firstCities = ["Raipur", "Bhilai", "Bilaspur", "Pendra"];
-export const nextCities = ["Rajnandgaon", "Dhamtari", "Saraipali", "Champa", "Korba", "Ambikapur", "Sitapur"];
+export const firstCities = ["Raipur", "Bhilai", "Bilaspur", "Korba", "Pendra"];
+export const nextCities = ["Rajnandgaon", "Dhamtari", "Saraipali", "Champa", "Ambikapur", "Sitapur"];
 
 export const nav = [
   { href: "/how-it-works", label: "How it works" },

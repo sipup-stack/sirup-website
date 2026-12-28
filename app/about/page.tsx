@@ -18,7 +18,7 @@ export default function Page() {
         <h2>Why local shops</h2>
         <p>Most areas already have someone selling water. We help those shops move from phone calls and notebooks to an app, so they reach more customers without changing how they work.</p>
         <h2>Where we are now</h2>
-        <p>We are preparing to open in Raipur, Bhilai, Bilaspur and Pendra. Other cities in Chhattisgarh come next.</p>
+        <p>We are preparing to open in Raipur, Bhilai, Bilaspur, Korba and Pendra. Other cities in Chhattisgarh come next.</p>
         <h2>The business</h2>
         <p>SipUp is operated by {site.legalName}, {site.address}.</p>
       </div>
