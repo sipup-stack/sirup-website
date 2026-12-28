@@ -1,8 +1,11 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import Faqs from "@/components/Faqs";
 import Shelf from "@/components/Shelf";
 import { customerFaqs } from "@/lib/faqs";
 import { firstCities, nextCities, whatsapp } from "@/lib/site";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   return (

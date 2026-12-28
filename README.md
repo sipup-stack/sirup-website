@@ -14,4 +14,19 @@ npm run build
 
 Copy rules from the client: never say "chilled"; use "Other Brands", not "City Local".
 
-Deploy: import this repo in Vercel. Main domain: `sipup.co.in`.
+## Deploy (DigitalOcean, Ubuntu 24.04)
+
+First time, as root on the server:
+
+```
+git clone https://github.com/sipup-stack/sirup-website /opt/sirup-website
+bash /opt/sirup-website/deploy/site.sh
+```
+
+When `sipup.co.in` points to the server, turn on HTTPS once:
+
+```
+certbot --nginx -d sipup.co.in -d www.sipup.co.in --redirect
+```
+
+After every change pushed to `main`: `bash /opt/sirup-website/deploy/site.sh`
