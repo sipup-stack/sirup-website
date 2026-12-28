@@ -12,6 +12,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: "SipUp: drinking water delivery near you", template: "%s | SipUp" },
   description: site.description,
+  // Proves to Meta Business that we own sipup.co.in. Do not remove.
+  other: { "facebook-domain-verification": "c835cxb46bsklq4hkn55akszuhvttc" },
   openGraph: { siteName: site.name, type: "website", locale: "en_IN", images: ["/og.png"] },
   twitter: { card: "summary_large_image", images: ["/og.png"] },
 };
